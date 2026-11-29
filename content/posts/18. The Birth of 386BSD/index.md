@@ -305,7 +305,7 @@ In 1993, separate BSD projects emerged from the 386BSD community. New releases w
 
 Many BSD users were excited when 386BSD 0.1 was released. But as the wait for the next release dragged on, they began moving to other projects, and 386BSD lost much of its development momentum.
 
-![Lynne holds a hand to her head, while William holds a card announcing the release of 386BSD 0.1.](images/losing-momentum.en.webp)
+![Lynne holds a hand to her head, while William holds a card announcing the release of 386BSD 0.1.](images/losing-momentum-en.en.webp)
 
 <!-- dialogue: lynne-missing-users -->
 > Where did all those users go?
@@ -326,8 +326,6 @@ Although 386BSD itself did not become a mainstream operating system, the Jolitze
 ## A Few Additional Notes
 
 * Not every workstation used a RISC processor. For example, NeXT's early systems used the [Motorola 68030](https://en.wikipedia.org/wiki/NeXT_Computer), a CISC processor.
-
-* [Alpha](https://en.wikipedia.org/wiki/DEC_Alpha)-based workstations were first introduced in [November 1992](https://en.wikipedia.org/wiki/DEC_3000_AXP), after the 386BSD project had already begun. The conversation above is reconstructed from a retrospective account, and its exact date is unknown.[\[1\]][reference-1] The DEC performance comparison and Intel performance projections also come from that account, which does not identify the DEC system involved.
 
 * The publication dates for the *Dr. Dobb's Journal* series are based on an article list Jolitz shared in a December 28, 1992, reply on comp.unix.bsd.[\[9\]][reference-9]
 
