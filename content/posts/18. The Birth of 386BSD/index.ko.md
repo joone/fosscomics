@@ -145,7 +145,7 @@ comicBreakpoint: 768
 
 :::panel rounded="true" style="border-width: 3px;border-color: black;"
 
-1980년대 말 인텔 386 PC가 보급되면서, 저렴한 PC에서도 32비트 처리와 페이징을 지원하는 [메모리 관리 장치(MMU)](https://ko.wikipedia.org/wiki/%EB%A9%94%EB%AA%A8%EB%A6%AC_%EA%B4%80%EB%A6%AC_%EC%9E%A5%EC%B9%98)의 기능을 활용할 수 있게 되었다. 당시 Xenix라는 상업용 유닉스도 존재했지만[\[7\]][reference-7], 졸리츠 부부는 이러한 386 PC에 자유롭게 배포할 수 있는 BSD를 구현했고[\[4\]][reference-4][\[5\]][reference-5], 이는 이후 FreeBSD와 NetBSD로 이어졌다[\[10\]][reference-10][\[11\]][reference-11]. 결과적으로 이들의 선택은 의미 있는 결실을 맺게 된다.
+1980년대 말 인텔 386 PC가 보급되면서, 저렴한 PC에서도 32비트 처리와 페이징을 지원하는 [메모리 관리 장치(MMU)](https://ko.wikipedia.org/wiki/%EB%A9%94%EB%AA%A8%EB%A6%AC_%EA%B4%80%EB%A6%AC_%EC%9E%A5%EC%B9%98)의 기능을 활용할 수 있게 되었다. 당시 Xenix라는 상업용 유닉스도 존재했지만[\[7\]][reference-7], 졸리츠 부부는 이러한 386 PC에 자유롭게 배포할 수 있는 BSD를 구현했다[\[4\]][reference-4][\[5\]][reference-5].
 
 ![HP-RISC, MIPS, IBM, SPARC, Motorola 칩들이 뒤처지고, 인텔 칩이 두 주먹을 들고 앞서 달린다.](images/racing-cpus.webp)
 
@@ -316,7 +316,7 @@ comicBreakpoint: 768
 
 한편 리누스 토발즈는 외부 패치를 적극 받아들이고 자주 릴리스하면서, 많은 개발자가 참여하는 리눅스 공동체를 키워갔다[\[1\]][reference-1][\[2\]][reference-2].
 
-비록 386BSD 자체는 주류 운영체제로 자리 잡지 못했지만, 졸리츠 부부의 작업은 FreeBSD와 NetBSD의 기반이 되었다[\[10\]][reference-10][\[11\]][reference-11]. 리눅스는 별도로 개발되었지만, 이들의 연재는 개발 초기의 리누스에게도 참고가 되었다[\[1\]][reference-1][\[2\]][reference-2].
+비록 386BSD 자체는 주류 운영체제로 자리 잡지 못했지만, 졸리츠 부부의 포팅 노력은 FreeBSD와 NetBSD의 기반이 되는 결실을 맺었다[\[10\]][reference-10][\[11\]][reference-11]. 리눅스는 별도로 개발되었지만, 이들의 연재는 개발 초기의 리누스에게도 참고가 되었다[\[1\]][reference-1][\[2\]][reference-2].
 
 :::
 

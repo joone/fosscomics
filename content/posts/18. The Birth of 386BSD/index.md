@@ -146,7 +146,7 @@ By the late 1980s, Sun Microsystems, IBM, Hewlett-Packard, Silicon Graphics, and
 
 :::panel rounded="true" style="border-width: 3px;border-color: black;"
 
-As Intel 386 PCs became more widely available in the late 1980s, affordable PCs could take advantage of 32-bit processing and a [memory management unit (MMU)](https://en.wikipedia.org/wiki/Memory_management_unit) with paging support. Commercial Unix systems such as Xenix already existed[\[7\]][reference-7], but the Jolitzes built a freely distributable BSD for these PCs[\[4\]][reference-4][\[5\]][reference-5]. Their work later became the foundation for FreeBSD and NetBSD[\[10\]][reference-10][\[11\]][reference-11]. Their choice of processor paid off.
+As Intel 386 PCs became more widely available in the late 1980s, affordable PCs could take advantage of 32-bit processing and a [memory management unit (MMU)](https://en.wikipedia.org/wiki/Memory_management_unit) with paging support. Commercial Unix systems such as Xenix already existed[\[7\]][reference-7], but the Jolitzes built a freely distributable BSD for these PCs[\[4\]][reference-4][\[5\]][reference-5].
 
 ![An Intel chip races ahead with its fists raised, while HP-RISC, MIPS, IBM, SPARC, and Motorola chips trail behind.](images/racing-cpus.webp)
 
@@ -319,7 +319,7 @@ Many BSD users were excited when 386BSD 0.1 was released. But as the wait for th
 
 Meanwhile, Linus welcomed outside patches and released often, building a Linux community in which many developers could participate[\[1\]][reference-1][\[2\]][reference-2].
 
-Although 386BSD itself did not become a mainstream operating system, the Jolitzes' work laid the foundations for FreeBSD and NetBSD[\[10\]][reference-10][\[11\]][reference-11]. Linux was developed independently, but their articles also helped Linus during its early development[\[1\]][reference-1][\[2\]][reference-2].
+Although 386BSD itself did not become a mainstream operating system, the Jolitzes' porting efforts paid off, laying the foundation for FreeBSD and NetBSD[\[10\]][reference-10][\[11\]][reference-11]. Linux was developed independently, but their articles also helped Linus during its early development[\[1\]][reference-1][\[2\]][reference-2].
 
 :::
 
