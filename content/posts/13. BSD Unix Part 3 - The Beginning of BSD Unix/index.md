@@ -88,7 +88,7 @@ Early BSD was not a standalone operating system: it was a collection of software
 
 At the time, an AT&T Unix source license was needed to get BSD.[&lbrack;2&rbrack;][2]
 
-![Bill Joy explains the distribution terms over the telephone.](images/licensing-the-distribution.en.webp)
+![Bill Joy explains the distribution terms over the telephone.](images/licensing-the-distribution.en.webp "valign:middle")
 
 <!-- dialogue: bill-license-required -->
 > If you already have a\

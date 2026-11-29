@@ -91,7 +91,7 @@ comicBreakpoint: 768
 
 당시 BSD는 지금처럼 자유롭게 재배포할 수 있는 소프트웨어가 아니었고, 배포를 받으려면 AT&T 유닉스 소스 라이선스가 필요했다.[&lbrack;2&rbrack;][2]
 
-![빌 조이가 전화 수화기를 들고 배포 조건을 설명한다.](images/licensing-the-distribution.ko.webp)
+![빌 조이가 전화 수화기를 들고 배포 조건을 설명한다.](images/licensing-the-distribution.ko.webp "valign:middle")
 
 <!-- dialogue: bill-license-required -->
 > 이미 유닉스 소스 라이선스를\
