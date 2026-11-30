@@ -4,11 +4,21 @@ date: "2026-09-30"
 image: feature.webp
 description: "벨 연구소에서 개발된 유닉스는 어떻게 대학과 기업으로 널리 퍼져 나갔을까? 그 실마리는 유닉스 코드를 들고 UC 버클리를 찾은 켄 톰슨에게서 찾을 수 있다."
 tags: BSD, Unix
+comicTypography:
+  desktopRem: 1.24
+  mobileRem: 1.1
+comicMaxWidth: 794
+comicBreakpoint: 768
 ---
 
-:::panel
+::::panels columns="2" ratios="41:59"
+:::panel id="ep11-title" title="true" rounded="true" style="border-width: 3px;border-color: black;"
 
-![AT&T UNIX라고 적힌 자기 테이프를 든 켄 톰슨.](images/feature.webp "size:55%")
+# BSD 유닉스 1화
+
+## UC 버클리로 간 유닉스 코드
+
+![AT&T UNIX라고 적힌 자기 테이프를 든 켄 톰슨.](images/feature.webp "size:80%")
 
 :::
 
@@ -24,6 +34,7 @@ tags: BSD, Unix
 
 
 :::
+::::
 
 :::panel rounded="true" style="border-width: 3px;border-color: black;"
 
@@ -38,7 +49,7 @@ tags: BSD, Unix
 
 :::panel rounded="true" style="border-width: 3px;border-color: black;"
 
-![청중 두 사람이 안경을 고쳐 쓰거나 팔짱을 끼고 놀란 표정을 짓는다.](images/questions.ko.webp "size:90%")
+![청중 두 사람이 안경을 고쳐 쓰거나 팔짱을 끼고 놀란 표정을 짓는다.](images/questions.ko.webp)
 
 <!-- dialogue: audience-a-question -->
 > C언어가 뭐야?
@@ -91,7 +102,7 @@ tags: BSD, Unix
 
 :::panel rounded="true" style="border-width: 3px;border-color: black;"
 
-![발표를 듣던 청중이 서로 이야기를 나누며 술렁인다.](images/audience.ko.webp "size:85%")
+![발표를 듣던 청중이 서로 이야기를 나누며 술렁인다.](images/audience.ko.webp)
 
 <!-- dialogue: audience-murmur -->
 > 웅성 웅성
@@ -121,9 +132,10 @@ tags: BSD, Unix
 
 :::
 
+::::panels columns="2"
 :::panel rounded="true" style="border-width: 3px;border-color: black;"
 
-![밥 패브리가 한 손을 펼쳐 학교의 사정을 설명한다.](images/mainframe.ko.webp "size:90%")
+![밥 패브리가 한 손을 펼쳐 학교의 사정을 설명한다.](images/mainframe.ko.webp)
 
 <!-- dialogue: fabry-mainframes -->
 > 저희 학교에는 메인프레임만 있습니다. 조만간 구매할 계획이 있으니 확보되는 대로 다시 연락드리겠습니다.
@@ -148,7 +160,9 @@ tags: BSD, Unix
 
 
 :::
+::::
 
+::::panels columns="2" ratios="58:42"
 :::panel rounded="true" style="border-width: 3px;border-color: black;"
 
 ![대학원생이 컴퓨터 앞에 앉아 작업하고, 패브리가 뒤에서 지켜본다.](images/errors.ko.webp "size:100%")
@@ -168,7 +182,7 @@ tags: BSD, Unix
 
 켄 톰슨은 모뎀을 통해 원격으로 디버깅을 돕는다. 버클리의 PDP-11/45에는 디스크 두 대가 하나의 컨트롤러에 연결되어 있었다. 컨트롤러가 두 디스크의 탐색 작업을 겹쳐 처리할 때 문제가 생겼고, 유닉스가 이를 지원하도록 하였다.[&lbrack;2&rbrack;][2]
 
-![컴퓨터 앞에 앉은 켄 톰슨이 두 팔을 들고 기뻐한다. 책상 위 전화기는 선으로 연결되어 있다.](images/running.ko.webp "size:85%")
+![컴퓨터 앞에 앉은 켄 톰슨이 두 팔을 들고 기뻐한다. 책상 위 전화기는 선으로 연결되어 있다.](images/running.ko.webp)
 
 <!-- dialogue: ken-running -->
 > 이제 제대로 돌아가는군!
@@ -176,12 +190,14 @@ tags: BSD, Unix
 
 
 :::
+::::
 
+::::panels columns="2"
 :::panel rounded="true" style="border-width: 3px;border-color: black;"
 
 유닉스는 전산과 학생들에게 인기가 많았지만, 수학과·통계학과는 DEC의 RSTS를 원했다. 결국 유닉스는 하루 8시간, RSTS는 나머지 16시간을 쓰기로 했다. 공평하게 쓰려고 시간대도 날마다 바꿨다. 사흘에 한 번은 자정부터 오전 8시까지가 유닉스 차례였다.[&lbrack;2&rbrack;][2]
 
-![학생들이 컴퓨터실 밖에서 기다린다. 문에는 통계학과 사용 중이며 전산과 학생은 출입 금지라는 안내가 붙어 있다.](images/shared.ko.webp "size:100%")
+![학생들이 컴퓨터실 밖에서 기다린다. 문에는 통계학과 사용 중이며 전산과 학생은 출입 금지라는 안내가 붙어 있다.](images/shared.ko.webp)
 
 <!-- dialogue: student-shared-machine -->
 > 유닉스 설치는 우리가 했는데...
@@ -214,9 +230,10 @@ tags: BSD, Unix
 
 컴퓨터 사용 시간은 여전히 부족했다. 버클리는 새 기종인 PDP-11/70을 구입했고, 컴퓨터는 1975년 가을에 도착한다.[&lbrack;2&rbrack;][2]
 
-![두 사람이 새로 들어온 대형 PDP-11/70 컴퓨터 양옆에 서 있다.](images/pdp1170.webp "size:100%")
+![두 사람이 새로 들어온 대형 PDP-11/70 컴퓨터 양옆에 서 있다.](images/pdp1170.webp "valign:middle")
 
 :::
+::::
 
 ::::panels columns="2" label=""
 
@@ -248,7 +265,7 @@ tags: BSD, Unix
 
 1975년, 켄 톰슨은 모교인 버클리 대학에서 방문 교수로 안식년을 보낸다. 톰슨은 제프 슈리브먼, 밥 크리들 등과 함께 새 PDP-11/70에서 유닉스 버전 6을 가동했다. 버클리에서 이어진 이러한 작업은 훗날 BSD 유닉스로 발전한다.[&lbrack;2&rbrack;][2]
 
-![선글라스를 쓴 켄 톰슨이 테이프를 넣은 여행 가방을 들고 걸어간다.](images/arrival.ko.webp "size:80%")
+![선글라스를 쓴 켄 톰슨이 테이프를 넣은 여행 가방을 들고 걸어간다.](images/arrival.ko.webp)
 
 <!-- dialogue: source-tape-caption -->
 > 유닉스 소스 코드가 담긴 테이프

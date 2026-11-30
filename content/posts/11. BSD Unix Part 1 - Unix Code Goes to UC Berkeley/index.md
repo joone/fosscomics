@@ -4,11 +4,21 @@ date: "2026-09-30"
 image: feature.webp
 description: "How did Unix spread from Bell Labs to universities and companies? One clue lies in Ken Thompson's visit to UC Berkeley, with Unix source code in hand."
 tags: BSD, Unix
+comicTypography:
+  desktopRem: 0.93
+  mobileRem: 0.93
+comicMaxWidth: 794
+comicBreakpoint: 768
 ---
 
-:::panel
+::::panels columns="2" ratios="41:59"
+:::panel id="ep11-title" title="true" rounded="true" style="border-width: 3px;border-color: black;"
 
-![Ken Thompson holds a reel of magnetic tape labeled AT&T UNIX.](images/feature.webp "size:55%")
+# BSD Unix, Part 1
+
+## Unix code goes to UC Berkeley
+
+![Ken Thompson holds a reel of magnetic tape labeled AT&T UNIX.](images/feature.webp "size:80%")
 
 :::
 
@@ -26,6 +36,7 @@ In 1973, Ken Thompson and Dennis Ritchie presented Unix at the Symposium on Oper
 
 
 :::
+::::
 
 :::panel rounded="true" style="border-width: 3px;border-color: black;"
 
@@ -40,7 +51,7 @@ In 1973, Ken Thompson and Dennis Ritchie presented Unix at the Symposium on Oper
 
 :::panel rounded="true" style="border-width: 3px;border-color: black;"
 
-![Two audience members react with surprise, one adjusting his glasses and the other folding his arms.](images/questions.en.webp "size:90%")
+![Two audience members react with surprise, one adjusting his glasses and the other folding his arms.](images/questions.en.webp)
 
 <!-- dialogue: audience-a-question -->
 > What's C?
@@ -93,7 +104,7 @@ In 1973, Ken Thompson and Dennis Ritchie presented Unix at the Symposium on Oper
 
 :::panel rounded="true" style="border-width: 3px;border-color: black;"
 
-![Members of the audience turn to one another and begin talking.](images/audience.en.webp "size:85%")
+![Members of the audience turn to one another and begin talking.](images/audience.en.webp)
 
 <!-- dialogue: audience-murmur -->
 > murmur murmur
@@ -123,9 +134,10 @@ After the talk, Professor Bob Fabry of the University of California, Berkeley ap
 
 :::
 
+::::panels columns="2"
 :::panel rounded="true" style="border-width: 3px;border-color: black;"
 
-![Fabry gestures with an open hand as he explains what computers Berkeley has.](images/mainframe.en.webp "size:90%")
+![Fabry gestures with an open hand as he explains what computers Berkeley has.](images/mainframe.en.webp)
 
 <!-- dialogue: fabry-mainframes -->
 > We only have mainframes. We're planning to buy a PDP-11. I'll be in touch once we have it.
@@ -150,7 +162,9 @@ Berkeley's computer science, mathematics, and statistics departments jointly pur
 
 
 :::
+::::
 
+::::panels columns="2" ratios="58:42"
 :::panel rounded="true" style="border-width: 3px;border-color: black;"
 
 ![Standiford works at a terminal while Fabry watches from behind him.](images/errors.en.webp "size:100%")
@@ -170,7 +184,7 @@ Berkeley's computer science, mathematics, and statistics departments jointly pur
 
 Thompson dialed in by modem to help. The trouble came when both disks tried to seek at once—their shared controller couldn't handle it reliably. With his help, Unix was finally running smoothly.[&lbrack;2&rbrack;][2]
 
-![Thompson raises both arms in celebration at his computer, with a telephone connected by a cable on the desk.](images/running.en.webp "size:85%")
+![Thompson raises both arms in celebration at his computer, with a telephone connected by a cable on the desk.](images/running.en.webp)
 
 <!-- dialogue: ken-running -->
 > Now it's working!
@@ -178,12 +192,14 @@ Thompson dialed in by modem to help. The trouble came when both disks tried to s
 
 
 :::
+::::
 
+::::panels columns="2"
 :::panel rounded="true" style="border-width: 3px;border-color: black;"
 
 The computer science students liked Unix, but the mathematics and statistics departments wanted DEC's RSTS. The compromise: eight hours a day for Unix, sixteen for RSTS. To keep things fair, the shifts rotated daily. Every third day, Unix got midnight to 8 a.m.[&lbrack;2&rbrack;][2]
 
-![Students wait outside a computer room reserved for the statistics department, with a sign barring computer science students.](images/shared.en.webp "size:100%")
+![Students wait outside a computer room reserved for the statistics department, with a sign barring computer science students.](images/shared.en.webp)
 
 <!-- dialogue: student-shared-machine -->
 > But we're the ones who installed Unix...
@@ -216,9 +232,10 @@ The computer science students liked Unix, but the mathematics and statistics dep
 
 There still wasn't enough computer time. Berkeley bought a newer model, the PDP-11/70, which arrived in the fall of 1975.[&lbrack;2&rbrack;][2]
 
-![Two people stand on either side of the newly arrived PDP-11/70.](images/pdp1170.webp "size:100%")
+![Two people stand on either side of the newly arrived PDP-11/70.](images/pdp1170.webp "valign:middle")
 
 :::
+::::
 
 ::::panels columns="2" label=""
 
@@ -250,7 +267,7 @@ There still wasn't enough computer time. Berkeley bought a newer model, the PDP-
 
 In 1975, Thompson returned to his alma mater, Berkeley, for a sabbatical as a visiting professor. Together with Jeff Schriebman and Bob Kridle, he got Unix Version 6 running on the new PDP-11/70. The work that followed at Berkeley would eventually grow into BSD Unix.[&lbrack;2&rbrack;][2]
 
-![Wearing sunglasses, Thompson walks with a suitcase carrying a Unix source tape.](images/arrival.en.webp "size:80%")
+![Wearing sunglasses, Thompson walks with a suitcase carrying a Unix source tape.](images/arrival.en.webp)
 
 <!-- dialogue: source-tape-caption -->
 > Unix source code on tape
