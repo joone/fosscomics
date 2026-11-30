@@ -4,7 +4,32 @@ date: "2026-10-11"
 image: feature.webp
 description: "At UC Berkeley, Bill Joy and Chuck Haley help Ken Thompson improve Pascal, then turn their attention to editing. The path from ed through em and ex leads to vi."
 tags: BSD, VI Editor
+comicTypography:
+  desktopRem: 0.93
+  mobileRem: 0.93
+comicMaxWidth: 794
+comicBreakpoint: 768
 ---
+
+<style>
+@media screen and (min-width: 768px) {
+  section.body #comic-panel-teletype-model-33 > .image-container > figure {
+    width: 50%;
+    margin-inline: auto;
+  }
+}
+</style>
+
+::::panels columns="2" ratios="41:59"
+:::panel id="ep12-title" title="true" rounded="true" style="border-width: 3px;border-color: black;"
+
+# BSD Unix, Part 2
+
+## The birth of the vi editor
+
+![Bill Joy types at a terminal with a green CRT screen.](images/bsd-title.webp)
+
+:::
 
 :::panel rounded="true" style="border-width: 3px;border-color: black;"
 
@@ -21,6 +46,7 @@ In 1975, Ken Thompson returned to his alma mater, UC Berkeley, for a sabbatical 
 <!-- /dialogue -->
 
 :::
+::::
 
 :::panel rounded="true" style="border-width: 3px;border-color: black;"
 
@@ -136,6 +162,7 @@ ed is the standard Unix text editor.
 This is line number two.
 ```
 
+::::panels columns="2"
 :::panel rounded="true" style="border-width: 3px;border-color: black;"
 
 In the 1960s, memory was scarce and modems were slow. Many terminals printed onto paper rather than displaying text on a screen. An editor with short commands made sense on terminals like these.[&lbrack;4&rbrack;][4]
@@ -157,6 +184,7 @@ By the 1970s, terminals with CRT screens were becoming common. Unix users were s
 <!-- /dialogue -->
 
 :::
+::::
 
 :::panel rounded="true" style="border-width: 3px;border-color: black;"
 
@@ -174,6 +202,7 @@ In the summer of 1976, George Coulouris visited Berkeley from Queen Mary College
 
 :::
 
+::::panels columns="2"
 :::panel rounded="true" style="border-width: 3px;border-color: black;"
 
 ![Professor George Coulouris speaks to Joy, who holds a reel of source-code tape.](images/em-source-tape.en.webp)
@@ -199,6 +228,7 @@ Joy and Haley built on em to develop ex. In 1977, Joy added the full-screen visu
 <!-- /dialogue -->
 
 :::
+::::
 
 :::panel rounded="true" style="border-width: 3px;border-color: black;"
 

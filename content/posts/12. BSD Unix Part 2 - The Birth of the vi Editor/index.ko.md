@@ -4,7 +4,32 @@ date: "2026-10-11"
 image: feature.webp
 description: "1975년 UC 버클리의 빌 조이와 척 핼리는 켄 톰슨의 파스칼 작업을 돕는다. ed와 em에서 출발한 ex의 비주얼 편집 모드는 vi 에디터로 이어진다."
 tags: BSD, VI Editor
+comicTypography:
+  desktopRem: 1.24
+  mobileRem: 1.1
+comicMaxWidth: 794
+comicBreakpoint: 768
 ---
+
+<style>
+@media screen and (min-width: 768px) {
+  section.body #comic-panel-teletype-model-33 > .image-container > figure {
+    width: 50%;
+    margin-inline: auto;
+  }
+}
+</style>
+
+::::panels columns="2" ratios="41:59"
+:::panel id="ep12-title" title="true" rounded="true" style="border-width: 3px;border-color: black;"
+
+# BSD 유닉스 2화
+
+## vi 에디터의 탄생
+
+![빌 조이가 녹색 CRT 화면이 달린 터미널에서 코딩한다.](images/bsd-title.webp)
+
+:::
 
 :::panel rounded="true" style="border-width: 3px;border-color: black;"
 
@@ -21,6 +46,7 @@ tags: BSD, VI Editor
 <!-- /dialogue -->
 
 :::
+::::
 
 :::panel rounded="true" style="border-width: 3px;border-color: black;"
 
@@ -136,6 +162,7 @@ ed is the standard Unix text editor.
 This is line number two.
 ```
 
+::::panels columns="2"
 :::panel rounded="true" style="border-width: 3px;border-color: black;"
 
 ed에디터가 이렇게 만들어진 것은 1960년대 컴퓨터 메모리가 귀했고, 당시에는 지금과 같은 모니터가 아니라 종이에 출력을 프린트하는 텔레 프린터를 사용했기 때문이다. 모뎀 속도 역시 느렸다.
@@ -157,6 +184,7 @@ ed에디터가 이렇게 만들어진 것은 1960년대 컴퓨터 메모리가 �
 <!-- /dialogue -->
 
 :::
+::::
 
 :::panel rounded="true" style="border-width: 3px;border-color: black;"
 
@@ -174,6 +202,7 @@ ed에디터가 이렇게 만들어진 것은 1960년대 컴퓨터 메모리가 �
 
 :::
 
+::::panels columns="2"
 :::panel rounded="true" style="border-width: 3px;border-color: black;"
 
 ![조지 쿨루리스 교수와 소스코드 테이프를 받은 빌 조이.](images/em-source-tape.ko.webp)
@@ -199,6 +228,7 @@ ed에디터가 이렇게 만들어진 것은 1960년대 컴퓨터 메모리가 �
 <!-- /dialogue -->
 
 :::
+::::
 
 :::panel rounded="true" style="border-width: 3px;border-color: black;"
 
