@@ -467,7 +467,7 @@ RMS는 제록스 프린터 프로그램 소스 코드 공개 문제로 인해 �
 
 :::panel rounded="true" style="border-width: 3px;border-color: black;"
 
-OS에서 제공하는 소프트웨어를 다른 사람과 공유할 수 없었고, 원하는 기능이 있어도 직접 고치는 대신 업체에 수정을 요청해야 했다. [\[4\]][reference-4]
+RMS에게는 소프트웨어를 쓰는 일과 이를 누군가와 공유하는 일이 서로 충돌하는 조건이었다. [\[4\]][reference-4]
 
 ![손이 펜으로 비밀유지 계약서에 서명하려 한다.](images/nda-contract.ko.webp)
 
