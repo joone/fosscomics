@@ -6,10 +6,25 @@
   <link rel="alternate" type="text/html" href="https://fosscomics.com/ko/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" title="English" href="https://fosscomics.com/feed.xml"/>
   <id>https://fosscomics.com/ko/</id>
-  <updated>2026-11-27T00:00:00.000Z</updated>
+  <updated>2026-12-06T00:00:00.000Z</updated>
   <author><name>Joone Hur</name></author>
   <logo>https://fosscomics.com/8.%20UNIX%20and%20C%20Language/images/feature.png</logo>
   <generator uri="https://github.com/joone/fossbook" version="0.8.9">Fossbook</generator>
+  <entry>
+    <title>19. 리차드 스톨만과 자유소프트웨어 이야기</title>
+    <link rel="alternate" type="text/html" href="https://fosscomics.com/ko/posts/19.%20Richard%20Stallman%20and%20Free%20Software/"/>
+    <id>https://fosscomics.com/ko/posts/19.%20Richard%20Stallman%20and%20Free%20Software/</id>
+    <published>2026-12-06T00:00:00.000Z</published>
+    <updated>2026-12-06T00:00:00.000Z</updated>
+    <author><name>Joone Hur</name></author>
+    <category term="GNU"/>
+    <category term="ITS"/>
+    <category term="PDP"/>
+    <category term="RMS"/>
+    <category term="WIKI"/>
+    <summary>해커 집단: 유닉스 공동체와 ITS 공동체. 해커 공동체는 크게 유닉스 공동체와 ITS 공동체의 두 흐름으로 나눠 볼 수 있다. 이번 이야기에서는 ITS 공동체의 공유 문화를 이어간 리차드 스톨만을 소개한다.</summary>
+    <media:thumbnail url="https://fosscomics.com/ko/posts/19.%20Richard%20Stallman%20and%20Free%20Software/images/feature.png"/>
+  </entry>
   <entry>
     <title>18. 386BSD의 탄생</title>
     <link rel="alternate" type="text/html" href="https://fosscomics.com/ko/posts/18.%20The%20Birth%20of%20386BSD/"/>
